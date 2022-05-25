@@ -10,7 +10,11 @@ Este proyecto ha sido realizado por 4 estudiantes, consiste en realizar la progr
 
 **3.Competencias integradas**
 
-**4.Funcionamiento**
+3.1 diagrama de flujo
+
+![](https://github.com/aigora/twE100_2122-proyecto-mumjatan/blob/master/DiagramaFlujoAjedrez.png?raw=true)
+
+**Funciones**
 
 Dentro de los archivos del proyecto se encuentran los archivos "funciones.h" y "funciones.c", la principal tarea de estos es llevar a cabo todos los procesos del juego, también se encuentra el archivo "tablero.c" que es desde el cual el programa lleva a cabo la ejecución de estas funciones.
 
