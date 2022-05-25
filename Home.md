@@ -4,15 +4,28 @@ Proyecto Mumjatan
 
 **1.Presentación del proyecto**
 
-Este proyecto ha sido realizado por 4 estudiantes, consiste en realizar la programación de un código en C para el funcionamiento de un tablero de ajedrez.
+Este proyecto ha sido realizado por 4 estudiantes, consiste en realizar la programación de un código en C para el funcionamiento de un tablero de ajedrez. El programa permite jugar partidas de ajedrez, entre las opciones que presenta destacan: la capacidad de iniciar nuevas partidas, guardar el progreso de partidas anteriores, cargar las partidas guardadas, disputar enfrentamientos contra la AI, y explicar las normas básicas del ajedrez además del funcionamiento el programa. 
 
 **2.Objetivos**
 
+**Primeros objetivos:**
+
+Al comienzo, el objetivo que queríamos alcanzar era que nuestro tablero de ajedrez pudiera tener un menú con el cual poder seleccionar varias opciones de las que estaban ya habilitadas en el programa, además de poder mantener partidas contra la AI, poder guardar partidas, cargar las partidas archivadas , y evitar fallos de interacción entre las fichas al realizar diferentes jugadas.
+
+**Objetivos conseguidos:**
+
+Después de muchos intentos conseguimos solucionar los problemas relacionados a la interacción entre fichas, sus movimientos, y la eliminación de piezas después que otras las quitaran del tablero al llegar a su posición. También pudimos solucionar los problemas relacionados a la AI, el guardado de partidas anteriores y la carga de estas ultimas desde los ficheros en los que estaban almacenadas.
+
+
 **3.Competencias integradas**
 
-3.1 diagrama de flujo
+**3.1 Diagrama de flujo**
 
 ![](https://github.com/aigora/twE100_2122-proyecto-mumjatan/blob/master/DiagramaFlujoAjedrez.png?raw=true)
+
+**3.2 Código**
+
+El código está escrito en lenguaje C, usando el programa Codeblocks para la realización del proyecto a medida que íbamos incorporando más código en el trabajo con cada aportación. El código del programa se compone de funciones, estructuras, bucles, librerías y ficheros, además del uso de la tabla ASCI. Ahora vamos a proceder a explicar cada parte de forma detallada:
 
 **Funciones**
 
