@@ -92,6 +92,10 @@ De la misma forma que hay una función para reconocer una pieza y verificar su m
 
 -_void cargarPartida()_
 
+**4.Tutorial**
+
+El ajedrez es un juego mundialmente conocido cuyas reglas no son extremadamente complicadas, por lo que al ser nuestro proyecto una adaptación del juego  original no supone un gran reto aprender a usar el programa. Al iniciar el programa aparece el menú, en el cual podemos elegir varias opciones: 1)Nueva partida, 2)Nueva partida contra la AI, 3)Cargar última partida y 4)Menú de normas. Al presionar la opción numero uno se crea un tablero 8x8 en el que se generan las piezas del jugador 1 en la parte superior del tablero y las piezas del jugador 2 en la parte inferior del tablero. Si pulsamos 2 podremos empezar una nueva partida contra la AI cuyo nivel de dificultad es fácil (realiza movimientos aleatorios sin tener en cuenta las jugadas del rival). Al pulsar 3 podemos cargar una de las partidas jugadas previamente con el fin de retomar las jugadas que no llegaron a finalizarse, estas se encuentran guardadas en un fichero propio. Por último, si decidimos pulsar 4 tendremos acceso al menú de normas, dentro del cual podemos encontrar información acerca del movimiento de las piezas () , las normas básicas del ajedrez, además del funcionamiento del programa.
+
 
 
 
