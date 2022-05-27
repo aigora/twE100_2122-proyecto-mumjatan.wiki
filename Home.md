@@ -4,17 +4,17 @@ Proyecto Mumjatan
 
 **1.Presentación del proyecto**
 
-Este proyecto ha sido realizado por 4 estudiantes, consiste en realizar la programación de un código en C para el funcionamiento de un tablero de ajedrez. El programa permite jugar partidas de ajedrez, entre las opciones que presenta destacan: la capacidad de iniciar nuevas partidas, guardar el progreso de partidas anteriores, cargar las partidas guardadas, disputar enfrentamientos contra la AI, y explicar las normas básicas del ajedrez además del funcionamiento el programa. 
+Este proyecto ha sido desarrollado por 4 estudiantes, consiste en realizar la programación de un código en C para el funcionamiento de un tablero de ajedrez. El programa permite jugar partidas de ajedrez, entre las opciones que presenta destacan: la capacidad de iniciar nuevas partidas, guardar el progreso de partidas anteriores, cargar las partidas guardadas, disputar enfrentamientos contra la AI, y explicar las normas básicas del ajedrez además del funcionamiento el programa. 
 
 **2.Objetivos**
 
 **Primeros objetivos:**
 
-Al comienzo, el objetivo que queríamos alcanzar era que nuestro tablero de ajedrez pudiera tener un menú con el cual poder seleccionar varias opciones de las que estaban ya habilitadas en el programa, además de poder mantener partidas contra la AI, poder guardar partidas, cargar las partidas archivadas , y evitar fallos de interacción entre las fichas al realizar diferentes jugadas.
+Al comienzo, el objetivo que queríamos alcanzar era que nuestro tablero de ajedrez pudiera tener un menú con el cual poder seleccionar varias opciones de las que estaban ya habilitadas en el programa, además de poder mantener partidas contra la AI, permitir guardar partidas, cargar las partidas archivadas , y evitar fallos de interacción entre las fichas al realizar diferentes jugadas.
 
 **Objetivos alcanzados:**
 
-Después de muchos intentos conseguimos solucionar los problemas relacionados a la interacción entre fichas, sus movimientos, y la eliminación de piezas después que otras las quitaran del tablero al llegar a su posición. También pudimos solucionar los problemas relacionados a la AI, el guardado de partidas anteriores y la carga de estas ultimas desde los ficheros en los que estaban almacenadas.
+Después de muchos intentos conseguimos solucionar los problemas relacionados a la interacción entre fichas, sus movimientos, y la eliminación de piezas después de que otras las quitaran del tablero al llegar a su posición. También pudimos solucionar los problemas relacionados a la AI, el guardado de partidas anteriores y la carga de estas ultimas desde los ficheros en los que estaban almacenadas. Además de solucionar errores hemos podido incorporar una pantalla de carga al inicio del programa y una pantalla final cuando al terminar la partida.
 
 
 **3.Competencias integradas**
@@ -106,8 +106,85 @@ De la misma forma que hay una función para reconocer una pieza y verificar su m
 
 **4.Tutorial**
 
-El ajedrez es un juego mundialmente conocido cuyas reglas no son extremadamente complicadas, por lo que al ser nuestro proyecto una adaptación del juego  original no supone un gran reto aprender a usar el programa. Al iniciar el programa aparece el menú, en el cual podemos elegir varias opciones: 1)Nueva partida, 2)Nueva partida contra la AI, 3)Cargar última partida y 4)Menú de normas. Al presionar la opción numero uno se crea un tablero 8x8 en el que se generan las piezas del jugador 1 en la parte superior del tablero y las piezas del jugador 2 en la parte inferior del tablero. Si pulsamos 2 podremos empezar una nueva partida contra la AI cuyo nivel de dificultad es fácil (realiza movimientos aleatorios sin tener en cuenta las jugadas del rival). Al pulsar 3 podemos cargar una de las partidas jugadas previamente con el fin de retomar las jugadas que no llegaron a finalizarse, estas se encuentran guardadas en un fichero propio. Por último, si decidimos pulsar 4 tendremos acceso al menú de normas, dentro del cual podemos encontrar información acerca del movimiento de las piezas () , las normas básicas del ajedrez, además del funcionamiento del programa.
+El ajedrez es un juego mundialmente conocido cuyas reglas no son extremadamente complicadas, por lo que al ser nuestro proyecto una adaptación del juego  original no supone un gran reto aprender a usar el programa. Al iniciar el programa aparece el menú, en el cual podemos elegir varias opciones: 1)Nueva partida, 2)Nueva partida contra la AI, 3)Cargar última partida y 4)Menú de normas. Al presionar la opción numero uno se crea un tablero 8x8 en el que se generan las piezas del jugador 1 en la parte superior del tablero y las piezas del jugador 2 en la parte inferior del tablero. Si pulsamos 2 podremos empezar una nueva partida contra la AI cuyo nivel de dificultad es fácil (realiza movimientos aleatorios sin tener en cuenta las jugadas del rival). Al pulsar 3 podemos cargar una de las partidas jugadas previamente con el fin de retomar las jugadas que no llegaron a finalizarse, estas se encuentran guardadas en un fichero propio. Por último, si decidimos pulsar 4 tendremos acceso al menú de normas, dentro del cual podemos encontrar información acerca del movimiento de las piezas () , las normas básicas del ajedrez, además del funcionamiento del programa. A continuación se explicará como usar el programa de forma adecuada:
 
+****Normas de movimiento:****
 
+*MOVIMIENTO DE LAS FICHAS*
 
+1. COMO SE MUEVE EL REY:
 
+El rey es la pieza mas importante, pero también una de las mas débiles. El rey solo
+puede avanzar una casilla en cualquier dirección: hacia arriba, hacia abajo, hacia
+los lados o en diagonal. En ningún caso el rey puede moverse a una casilla en la
+que estaría en jaque, es decir, en la que pudiera ser capturado. Recuerda que cuando
+el rey esta directamente amenazado por otra pieza, se dice que esta "en jaque".
+
+2. COMO SE MUEVE LA DAMA:
+
+La dama (reina) es la pieza mas poderosa. Puede moverse en cualquier dirección (hacia
+adelante, hacia atrás, hacia los lados o en diagonal) y tantas casillas como se quiera;
+siempre y cuando no pase por encima de una pieza de su color. Como ocurre con todas las
+piezas, si la dama captura una pieza rival, su movimiento ha terminado. Observa como la
+dama blanca captura a la dama negra y obliga a moverse al rey negro.
+
+3. COMO SE MUEVE LA TORRE:
+
+La torre puede moverse tantas casillas como quiera, pero solo hacia adelante, hacia atrás
+o hacia los lados. Las torres son piezas especialmente poderosas cuando trabajan juntas
+y se protegen mutuamente.
+
+4. COMO SE MUEVE EL ALFÍL:
+
+El alfil puede moverse tan lejos como quiera, pero siempre en diagonal. Cada alfil comienza
+en una casilla de un color (claro u oscuro) y debe permanecer toda la partida en ese color.
+Los dos alfiles trabajan bien juntos porque se cubren las debilidades mutuamente.
+
+5. COMO SE MUEVE EL CABALLO:
+
+Los caballos se mueven de una manera muy diferente a la de las otras piezas: avanzan dos
+casillas en una dirección y luego una mas en un ángulo de 90 grados, dibujando en su
+desplazamiento una letra "L" sobre el tablero. Los caballos también son las únicas piezas
+que pueden saltar sobre otras.
+
+6. COMO SE MUEVE EL PEÓN:
+
+Los peones tienen la particularidad de que se mueven y capturan de diferentes maneras:
+se mueven hacia adelante, pero capturan en diagonal. Los peones solo pueden avanzar una
+casilla en cada jugada, a excepción de su primer movimiento en el que puedan avanzar dos
+casillas. Los peones solo pueden capturar una casilla situada en diagonal y frente a ellos.
+Nunca pueden retroceder, ni siquiera para capturar una pieza. Los peones no pueden moverse si
+en su camino encuentran una pieza que ocupe la casilla situada directamente frente a ellos y
+tampoco pueden capturarla.
+
+**Normas básicas sobre el juego:**
+
+*REGLAS BASICAS*
+
+1. El Ajedrez se juega entre dos jugadores y mueven ambos por turnos.
+Nunca puede un jugador hacer dos movimientos seguidos.
+
+2. Empiezan siempre a mover en primer lugar las piezas blancas.
+
+3. Cuando una pieza rival amenaza comer al rey (Jaque) se debe
+evitar antes de hacer cualquier otro movimiento.
+
+4. La partida termina con el Jaque Mate que es la posición en la
+que no es posible evitar que el rey sea comido por una pieza rival.
+
+5. La partida termina en Tablas (Empate) cuando no hay piezas suficientes
+por ningún bando para dar jaque mate o se repite 3 veces seguidas una misma
+posición.
+
+6. También son tablas si el rey, sin estar en jaque, no tiene movimientos
+legales sin ser comido y no hay otros movimientos legales por hacer.
+
+7. Son tablas también si después de 50 movimientos no se mueve un peón o
+se come una pieza.
+
+8. Si se juega con un reloj de Ajedrez pierde la partida el jugador que
+agota su tiempo.
+
+**5.¿Por qué lo hemos organizado así?**
+
+Lo hemos organizado de esta manera ya que hemos pensado que es la más adecuada y comprensible para el diseño de un tablero de ajedrez. En caso de algún tipo de duda hemos incorporado un conjunto de normas y explicaciones para poder resolver de forma independiente cualquier tipo de problema respecto a la experiencia interactiva del proyecto.
