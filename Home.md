@@ -1,12 +1,12 @@
-Proyecto Mumjatan
+#**Proyecto Mumjatan**
 
 ![](https://github.com/aigora/twE100_2122-proyecto-mumjatan/blob/master/logo.png?raw=true)
 
-**1.Presentación del proyecto**
+**#1.Presentación del proyecto**
 
 Este proyecto ha sido desarrollado por 4 estudiantes, consiste en realizar la programación de un código en C para el funcionamiento de un tablero de ajedrez. El programa permite jugar partidas de ajedrez, entre las opciones que presenta destacan: la capacidad de iniciar nuevas partidas, guardar el progreso de partidas anteriores, cargar las partidas guardadas, disputar enfrentamientos contra la AI, y explicar las normas básicas del ajedrez además del funcionamiento el programa. 
 
-**2.Objetivos**
+**#2.Objetivos**
 
 **Primeros objetivos:**
 
@@ -17,7 +17,7 @@ Al comienzo, el objetivo que queríamos alcanzar era que nuestro tablero de ajed
 Después de muchos intentos conseguimos solucionar los problemas relacionados a la interacción entre fichas, sus movimientos, y la eliminación de piezas después de que otras las quitaran del tablero al llegar a su posición. También pudimos solucionar los problemas relacionados a la AI, el guardado de partidas anteriores y la carga de estas ultimas desde los ficheros en los que estaban almacenadas. Además de solucionar errores hemos podido incorporar una pantalla de carga al inicio del programa y una pantalla final cuando al terminar la partida.
 
 
-**3.Competencias integradas**
+**#3.Competencias integradas**
 
 **3.1 Diagrama de flujo**
 
@@ -124,7 +124,23 @@ De la misma forma que hay una función para reconocer una pieza y verificar su m
 
 -_void cargarPartida()_
 
-**4.Tutorial**
+Estas funciones permiten cargar las partidas almacenadas previamente sin perder los datos guardados de las partidas jugadas anteriormente.
+
+-void delay (int secs);
+
+Esta función permite que las acciones vayan con cierto retraso de x segundos.
+
+-void animación_bienvenida();
+
+-void animación_ganador0(); 
+
+-void animación_ganador1(); 
+
+-void animación_despedida();
+
+Todas estas funciones cnsisten en la lectura de un fichero que será cerrado tras permanecer un tiempo x en la pantalla debido a la función void delay (int secs);
+
+**#4.Tutorial**
 
 El ajedrez es un juego mundialmente conocido cuyas reglas no son extremadamente complicadas, por lo que al ser nuestro proyecto una adaptación del juego  original no supone un gran reto aprender a usar el programa. Al iniciar el programa aparece el menú, en el cual podemos elegir varias opciones: 1)Nueva partida, 2)Nueva partida contra la AI, 3)Cargar última partida y 4)Menú de normas. Al presionar la opción numero uno se crea un tablero 8x8 en el que se generan las piezas del jugador 1 en la parte superior del tablero y las piezas del jugador 2 en la parte inferior del tablero. Si pulsamos 2 podremos empezar una nueva partida contra la AI cuyo nivel de dificultad es fácil (realiza movimientos aleatorios sin tener en cuenta las jugadas del rival). Al pulsar 3 podemos cargar una de las partidas jugadas previamente con el fin de retomar las jugadas que no llegaron a finalizarse, estas se encuentran guardadas en un fichero propio. Por último, si decidimos pulsar 4 tendremos acceso al menú de normas, dentro del cual podemos encontrar información acerca del movimiento de las piezas () , las normas básicas del ajedrez, además del funcionamiento del programa. A continuación se explicará como usar el programa de forma adecuada:
 
@@ -205,6 +221,6 @@ se come una pieza.
 8. Si se juega con un reloj de Ajedrez pierde la partida el jugador que
 agota su tiempo.
 
-**5.¿Por qué lo hemos organizado así?**
+**#5.¿Por qué lo hemos organizado así?**
 
 Lo hemos organizado de esta manera ya que hemos pensado que es la más adecuada y comprensible para el diseño de un tablero de ajedrez. En caso de algún tipo de duda hemos incorporado un conjunto de normas y explicaciones para poder resolver de forma independiente cualquier tipo de problema respecto a la experiencia interactiva del proyecto.
