@@ -27,6 +27,26 @@ Después de muchos intentos conseguimos solucionar los problemas relacionados a 
 
 El código está escrito en lenguaje C, usando el programa Codeblocks para la realización del proyecto a medida que íbamos incorporando más código en el trabajo con cada aportación. El código del programa se compone de funciones, estructuras, bucles, librerías y ficheros, además del uso de la tabla ASCI. Ahora vamos a proceder a explicar cada parte de forma detallada:
 
+**Ficheros**
+
+Existen varios tipos de ficheros: 
+Como_funciona.txt: sirve para almacenar la información útil respecto al uso del programa.
+
+Movimiento_fichas.txt: sirve para guardar la información referente al tipo de movimiento que puede realizar cada determinado tipo de ficha, y a la jerarquía de las piezas dentro del tablero.
+
+reglas_básicas.txt: es un fichero de lectura  en el que están explicadas de forma detallada las reglas y normas que componen el ajedrez.
+
+ganador_0.txt: animación que aparece al obtener la victoria el jugador 0.
+
+ganador_1.txt: animación que aparece al obtener la victoria el jugador 1.
+
+mumjatan.txt: es una animación de inicio que aparece al ejecutar el programa.
+
+hasta_luego.txt: animación que aparece al finalizar una partida.
+
+guardado.txt y turnoGuardado.txt: son ficheros que permiten cargar y guardas las partidas que se están jugando o se han jugado.
+
+
 **Librerías**
 
 "functions.h": es una librería creada específicamente para almacenar las funciones relacionadas con el proyecto. En esta librería se pueden encontrar las funciones relacionadas con el movimiento de las piezas, el jaque al rey, el tamaño del tablero, las restricciones de cada pieza, etc.
