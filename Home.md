@@ -12,7 +12,7 @@ Este proyecto ha sido realizado por 4 estudiantes, consiste en realizar la progr
 
 Al comienzo, el objetivo que queríamos alcanzar era que nuestro tablero de ajedrez pudiera tener un menú con el cual poder seleccionar varias opciones de las que estaban ya habilitadas en el programa, además de poder mantener partidas contra la AI, poder guardar partidas, cargar las partidas archivadas , y evitar fallos de interacción entre las fichas al realizar diferentes jugadas.
 
-**Objetivos conseguidos:**
+**Objetivos alcanzados:**
 
 Después de muchos intentos conseguimos solucionar los problemas relacionados a la interacción entre fichas, sus movimientos, y la eliminación de piezas después que otras las quitaran del tablero al llegar a su posición. También pudimos solucionar los problemas relacionados a la AI, el guardado de partidas anteriores y la carga de estas ultimas desde los ficheros en los que estaban almacenadas.
 
@@ -26,6 +26,18 @@ Después de muchos intentos conseguimos solucionar los problemas relacionados a 
 **3.2 Código**
 
 El código está escrito en lenguaje C, usando el programa Codeblocks para la realización del proyecto a medida que íbamos incorporando más código en el trabajo con cada aportación. El código del programa se compone de funciones, estructuras, bucles, librerías y ficheros, además del uso de la tabla ASCI. Ahora vamos a proceder a explicar cada parte de forma detallada:
+
+**Librerías**
+
+"functions.h": es una librería creada específicamente para almacenar las funciones relacionadas con el proyecto. En esta librería se pueden encontrar las funciones relacionadas con el movimiento de las piezas, el jaque al rey, el tamaño del tablero, las restricciones de cada pieza, etc.
+
+<stdio.h>: significa "standard input-output header" (cabecera estándar E/S), es el archivo de cabecera que contiene las definiciones de las constantes, las macros, las declaraciones de funciones de la biblioteca estándar del lenguaje de programación C para hacer operaciones, estándar, de entrada y salida, así como la definición de tipos necesarias para dichas operaciones.
+
+<stdlib.h>: significa "standard library", es el archivo de cabecera de la biblioteca estándar de propósito general del lenguaje de programación C. Contiene los prototipos de funciones de C para gestión de memoria dinámica, control de procesos y otras.
+
+<math.h>: está diseñado para realizar operaciones matemáticas básicas.
+
+<time.h>: está relacionado con el formato de hora y fecha, es un archivo de cabecera de la biblioteca estándar del leguaje de programación C que contiene funciones para manipular y formatear la fecha y hora del sistema.
 
 **Funciones**
 
